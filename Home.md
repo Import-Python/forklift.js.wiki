@@ -3,12 +3,12 @@
 ---
 
 JavaScript UI Management System
-- Getting Started
+- Installing
 - Developing
     - App Creation
         - Palette
-            - PaletteBox
             - PalleteLoader
+            - PaletteBox
         - Unit
         - Packages
    - App Loading
