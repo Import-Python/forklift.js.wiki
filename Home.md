@@ -3,9 +3,9 @@
 ---
 
 JavaScript UI Management System
-- Installing
+- [Installing](/Import-Python/forklift.js/wiki/Installing-&-Requirements)
 - Developing
-    - App Creation
+    - [App Creation](/Import-Python/forklift.js/wiki/App-Creation)
         - Palette
             - PalleteLoader
             - PaletteBox
