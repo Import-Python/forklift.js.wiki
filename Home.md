@@ -1,14 +1,16 @@
-![Test](https://user-images.githubusercontent.com/13824197/31257099-af7bbeba-aa04-11e7-8a60-ea2cc96c9cee.png "forklift.js")
-
-A JavaScript UI Management System
+![forklift.js](https://user-images.githubusercontent.com/13824197/31257099-af7bbeba-aa04-11e7-8a60-ea2cc96c9cee.png "forklift.js")
 
 ---
 
-* Usage
-* Creating Palettes
-* Making Palette Boxes
-* Using Palette Boxes
-* Using Event System
+JavaScript UI Management System
+- Getting Started
+- Developing
+    - App Creation
+        - Palette
+            - PaletteBox
+            - PalleteLoader
+        - Unit
+        - Packages
+   - App Loading
+        - Configurrations
 
-* Creating Units
-* Hooking Units (for Palettes and Units)
