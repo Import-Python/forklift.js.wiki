@@ -4,16 +4,15 @@
 
 # Installing 
 
-As shown on the last page, follow the file structure
-
 ### Using NPM
-The PaletteLoader is the main class that loads anything that a palette might require. 
-At the moment PaletteBoxes are the only thing
+You can use NPM to install this git repo like:
 ```bash
 npm install github:Import-Python/forklift.js
 ```
 
-### Using the file
+### Using direct file
+If you rather, you can just download the forklift.js file (or minified version) to a directory preferred.
+
 ---
 # Requirements 
 
