@@ -2,24 +2,25 @@
 
 ---
 
-# Getting Started
+# Creating Palette
 
-### Installation & Requirements
-To begin, we must install forklift. This can be accomplished by one of the method below:
-- ` npm install github:ImportPython/forklift.js`
-- Copy either `forklift.js` and/or `forklift.min.js` into project directory
+As shown on the last page, follow the file structure
+
+### PaletteLoader
+The PaletteLoader is the main class that loads anything that a palette might require. 
+At the moment PaletteBoxes are the only thing
+```javascript
+class Palette extends forklift.PaletteLoader {
+    constructor(p) {
+        super(p)
+    }
+}
 
 
-Also forklift uses CommonJS require, so if you plan to use it in a browser it might need Browserify,
 
-### Loading 
-To load forklift.js its very simple:
-```html
-<script src="./node_modules/forklift.js/forklift.js/"></script>
+
 ```
-That's it! Now you can start making your application!
 
----
 
-#### Next: [App Development](http://google.com)
+#### Next: [Loading a Palette](http://google.com)
 
