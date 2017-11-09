@@ -22,5 +22,5 @@ With the use of forklift.js (designed primarily for Electron), it uses CommonJS 
 
 ---
 
-#### Next: [App Creation](http://google.com)
+#### Next: [App Creation](/Import-Python/forklift.js/wiki/App-Creation)
 
