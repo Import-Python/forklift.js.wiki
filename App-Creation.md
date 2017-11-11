@@ -25,9 +25,13 @@ This is the standard file structure that is recommenced if forklift is being use
  
 ```
 # Loading forklift.js 
+To load forklift.js, it simple as:
+```html (
+<script src="./node_modules/forklift.js/forklift.js"></script>
+```
+The source attribute might need to be changed based on your project configuration 
 
-..
- 
+---
 
 #### Next: [Loading a Palette](http://google.com)
 
