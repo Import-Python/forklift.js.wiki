@@ -10,7 +10,9 @@ JavaScript UI Management System
             - PalleteLoader
             - PaletteBox
         - Unit
-        - Packages
-   - App Loading
-        - Configurrations
+- API Refrence
+    - forklift.App
+        - forklift.App.getPaletteInstance() 
+        - forklift.App.getPalette() 
+        - forklift.App.getUnit()
 
